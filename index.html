@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bodegón La Morocha · Club Oeste, Caballito</title>
+<meta name="description" content="El auténtico bodegón de club en el corazón de Caballito. Porciones abundantes, parrilla a las brasas y recetas caseras.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,700;1,9..144,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+tailwind.config = { theme: { extend: {
+  colors: { crema:'#F8F4EC', carbon:'#181412', tinta:'#1E1916', marfil:'#FAF6F0', malbec:'#8B1E24', brasa:'#D4882A' },
+  fontFamily: { serif:['Fraunces','Georgia','serif'], sans:['"Plus Jakarta Sans"','Inter','system-ui','sans-serif'] }
+}}}
+</script>
+<style>
+  html{scroll-behavior:smooth}
+  body{font-family:'Plus Jakarta Sans',system-ui,sans-serif;background:#F8F4EC;color:#1E1916}
+  .reveal{opacity:0;transform:translateY(24px);transition:opacity .8s ease,transform .8s ease}
+  .reveal.in{opacity:1;transform:none}
+  .photo{background:linear-gradient(135deg,#8B1E24,#D4882A);overflow:hidden}
+  .photo img{width:100%;height:100%;object-fit:cover;filter:sepia(.18) saturate(1.1) contrast(1.03);transition:transform .7s ease}
+  .card:hover .photo img{transform:scale(1.07)}
+  .card{transition:transform .35s ease,box-shadow .35s ease}
+  .card:hover{transform:translateY(-6px);box-shadow:0 24px 40px -18px rgba(24,20,18,.45)}
+  .tab.active{background:#8B1E24;color:#FAF6F0;border-color:#8B1E24}
+  .btn{transition:transform .2s ease,box-shadow .2s ease,background .2s}
+  .btn:hover{transform:translateY(-2px)}
+  @keyframes pulse-ring{0%{box-shadow:0 0 0 0 rgba(37,211,102,.55)}100%{box-shadow:0 0 0 18px rgba(37,211,102,0)}}
+  .wa-float{animation:pulse-ring 2.2s infinite}
+  @media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}.wa-float{animation:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<header id="nav" class="fixed top-0 inset-x-0 z-50 transition-colors duration-300">
+  <div class="max-w-6xl mx-auto px-5 h-16 flex items-center justify-between">
+    <a href="#inicio" class="font-serif text-xl font-bold text-marfil">Bodegón <span class="text-brasa italic">La Morocha</span></a>
+    <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-marfil/90">
+      <a class="hover:text-brasa transition" href="#estrella">Platos Estrella</a>
+      <a class="hover:text-brasa transition" href="#carta">La Carta</a>
+      <a class="hover:text-brasa transition" href="#club">El Club</a>
+      <a class="hover:text-brasa transition" href="#ubicacion">Ubicación</a>
+    </nav>
+    <div class="flex items-center gap-3">
+      <a href="https://wa.me/5491170765666?text=Hola%20La%20Morocha,%20quiero%20hacer%20una%20reserva" class="btn bg-brasa text-carbon text-sm font-bold px-4 py-2 rounded-full hover:bg-marfil">Reservar mesa</a>
+      <button id="burger" aria-label="Menú" class="md:hidden text-marfil p-1">
+        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </div>
+  </div>
+  <div id="mobmenu" class="hidden md:hidden bg-carbon/95 backdrop-blur px-5 pb-5 text-marfil font-medium">
+    <a class="block py-3 border-t border-white/10" href="#estrella">Platos Estrella</a>
+    <a class="block py-3 border-t border-white/10" href="#carta">La Carta</a>
+    <a class="block py-3 border-t border-white/10" href="#club">El Club</a>
+    <a class="block py-3 border-t border-white/10" href="#ubicacion">Ubicación</a>
+  </div>
+</header>
+
+<!-- HERO -->
+<section id="inicio" class="relative min-h-[100svh] flex items-end md:items-center bg-carbon text-marfil overflow-hidden">
+  <div class="absolute inset-0 photo">
+    <img src="https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=1800&q=80" alt="Parrillada argentina" onerror="this.remove()" class="opacity-60">
+  </div>
+  <div class="absolute inset-0 bg-gradient-to-t from-carbon via-carbon/70 to-carbon/30"></div>
+  <div class="relative max-w-6xl mx-auto px-5 pt-28 pb-16 md:py-32">
+    <p class="inline-block text-[11px] sm:text-xs tracking-[.18em] font-semibold text-brasa border border-brasa/50 rounded-full px-4 py-2 mb-6">CLUB OESTE · CABALLITO · 4.7 ★ (+2.400 reseñas en Google)</p>
+    <h1 class="font-serif font-bold text-4xl sm:text-5xl md:text-7xl leading-[1.05] max-w-3xl">El auténtico bodegón de club en el <em class="text-brasa">corazón de Caballito.</em></h1>
+    <p class="mt-6 text-base sm:text-lg text-marfil/85 max-w-xl">Porciones abundantes para compartir, parrilla a las brasas y recetas caseras hechas en el momento.</p>
+    <div class="mt-9 flex flex-col sm:flex-row gap-3">
+      <a href="https://wa.me/5491170765666?text=Hola%20La%20Morocha,%20quiero%20hacer%20una%20reserva" class="btn inline-flex items-center justify-center gap-2 bg-brasa text-carbon font-bold px-7 py-4 rounded-full hover:bg-marfil">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M20.5 3.5A11.8 11.8 0 0 0 12 0C5.4 0 .1 5.3.1 11.9c0 2.1.6 4.1 1.6 5.9L0 24l6.4-1.7a11.9 11.9 0 0 0 5.6 1.4c6.6 0 11.9-5.3 11.9-11.9 0-3.2-1.2-6.2-3.4-8.3zM12 21.7a9.8 9.8 0 0 1-5-1.4l-.4-.2-3.800 1 1-3.700-.2-.4A9.800 9.800 0 1 1 12 21.700zm5.400-7.300c-.3-.1-1.700-.8-2-.9s-.5-.1-.7.1-.8.9-.9 1.100-.3.2-.6.1a8 8 0 0 1-4-3.500c-.3-.5.300-.5.800-1.600.1-.2 0-.4 0-.5l-.9-2.200c-.2-.6-.5-.5-.7-.5h-.6a1.200 1.200 0 0 0-.9.4 3.700 3.700 0 0 0-1.100 2.700 6.400 6.400 0 0 0 1.300 3.400 14.700 14.700 0 0 0 5.600 4.900c2 .8 2.800.9 3.800.7a3.200 3.200 0 0 0 2.100-1.500 2.600 2.600 0 0 0 .2-1.500c-.1-.1-.3-.2-.6-.3z"/></svg>
+        Reservar por WhatsApp
+      </a>
+      <a href="#carta" class="btn inline-flex items-center justify-center border border-marfil/50 px-7 py-4 rounded-full font-semibold hover:bg-marfil hover:text-carbon">Explorar la carta</a>
+    </div>
+  </div>
+</section>
+
+<!-- PLATOS ESTRELLA -->
+<section id="estrella" class="py-20 md:py-28">
+  <div class="max-w-6xl mx-auto px-5">
+    <div class="reveal max-w-2xl">
+      <p class="text-malbec font-bold tracking-[.2em] text-xs mb-3">PLATOS ESTRELLA</p>
+      <h2 class="font-serif font-bold text-3xl md:text-5xl">Los Clásicos de La Morocha</h2>
+      <p class="mt-4 text-tinta/70">Platos para compartir, como se come en un bodegón de verdad.</p>
+    </div>
+    <div class="mt-12 grid sm:grid-cols-2 gap-6">
+      <article class="card reveal bg-white rounded-3xl overflow-hidden border border-black/5">
+        <div class="photo h-56"><img loading="lazy" src="https://images.unsplash.com/photo-1630384060421-cb20d0e0649d?auto=format&fit=crop&w=900&q=75" alt="Provoleta" onerror="this.remove()"></div>
+        <div class="p-6"><div class="flex justify-between items-baseline gap-4"><h3 class="font-serif font-bold text-xl">Provoleta La Morocha</h3><span class="font-bold text-malbec whitespace-nowrap">$15.000</span></div>
+        <p class="mt-2 text-sm text-tinta/70">Morrón asado, tomate, cantimpalo, champignones y huevo frito.</p><p class="mt-3 text-xs font-semibold text-brasa">Pican 2</p></div>
+      </article>
+      <article class="card reveal bg-white rounded-3xl overflow-hidden border border-black/5">
+        <div class="photo h-56"><img loading="lazy" src="https://images.unsplash.com/photo-1509722747041-616f39b57569?auto=format&fit=crop&w=900&q=75" alt="Empanadas fritas" onerror="this.remove()"></div>
+        <div class="p-6"><div class="flex justify-between items-baseline gap-4"><h3 class="font-serif font-bold text-xl">Empanadas Fritas La Morocha</h3><span class="font-bold text-malbec whitespace-nowrap">$3.000</span></div>
+        <p class="mt-2 text-sm text-tinta/70">Queso azul, chorizo colorado, panceta, ciruela y mozzarella.</p><p class="mt-3 text-xs font-semibold text-brasa">Precio por unidad</p></div>
+      </article>
+      <article class="card reveal bg-white rounded-3xl overflow-hidden border border-black/5">
+        <div class="photo h-56"><img loading="lazy" src="https://images.unsplash.com/photo-1599921841143-819065a55cc6?auto=format&fit=crop&w=900&q=75" alt="Milanesa a la fugazzeta" onerror="this.remove()"></div>
+        <div class="p-6"><div class="flex justify-between items-baseline gap-4"><h3 class="font-serif font-bold text-xl">Milanesa de Carré de Cerdo a la Fugazzeta</h3><span class="font-bold text-malbec whitespace-nowrap">$34.000</span></div>
+        <p class="mt-2 text-sm text-tinta/70">Con puré de batata y huevos fritos.</p><p class="mt-3 text-xs font-semibold text-brasa">Comen 2/3</p></div>
+      </article>
+      <article class="card reveal bg-white rounded-3xl overflow-hidden border border-black/5">
+        <div class="photo h-56"><img loading="lazy" src="https://images.unsplash.com/photo-1558030006-450675393462?auto=format&fit=crop&w=900&q=75" alt="Parrillada" onerror="this.remove()"></div>
+        <div class="p-6"><div class="flex justify-between items-baseline gap-4"><h3 class="font-serif font-bold text-xl">Parrillada Clásica</h3><span class="font-bold text-malbec text-right">$49.000 <span class="text-xs font-medium text-tinta/60">para 2</span><br>$78.000 <span class="text-xs font-medium text-tinta/60">para 4</span></span></div>
+        <p class="mt-2 text-sm text-tinta/70">Chorizo, morcilla, chinchulines, riñón, asado, vacío, bondiola y pollo con papas fritas.</p></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- CARTA -->
+<section id="carta" class="bg-carbon text-marfil py-20 md:py-28">
+  <div class="max-w-4xl mx-auto px-5">
+    <div class="reveal text-center">
+      <p class="text-brasa font-bold tracking-[.2em] text-xs mb-3">LA CARTA</p>
+      <h2 class="font-serif font-bold text-3xl md:text-5xl">Elegí tu categoría</h2>
+    </div>
+    <div id="tabs" class="mt-10 flex gap-2 overflow-x-auto pb-2 md:justify-center" role="tablist">
+      <button class="tab active shrink-0 border border-marfil/30 rounded-full px-5 py-2.5 text-sm font-semibold transition" data-t="entradas">Entradas y Minutas</button>
+      <button class="tab shrink-0 border border-marfil/30 rounded-full px-5 py-2.5 text-sm font-semibold transition" data-t="parrilla">Parrilla</button>
+      <button class="tab shrink-0 border border-marfil/30 rounded-full px-5 py-2.5 text-sm font-semibold transition" data-t="pastas">Pastas Caseras</button>
+      <button class="tab shrink-0 border border-marfil/30 rounded-full px-5 py-2.5 text-sm font-semibold transition" data-t="postres">Postres</button>
+    </div>
+    <div id="menu" class="mt-8 divide-y divide-white/10"></div>
+    <p class="mt-6 text-center text-xs text-marfil/50">Precios en pesos argentinos. Consultá por WhatsApp los valores actualizados de cada plato.</p>
+  </div>
+</section>
+
+<!-- RITUALES -->
+<section class="py-16 md:py-20">
+  <div class="max-w-6xl mx-auto px-5 grid md:grid-cols-2 gap-6">
+    <div class="reveal rounded-3xl bg-malbec text-marfil p-8 md:p-10">
+      <p class="text-brasa text-xs font-bold tracking-[.2em]">RITUALES DE LA SEMANA</p>
+      <h3 class="font-serif font-bold text-3xl mt-3">Menú Ejecutivo</h3>
+      <p class="mt-3 text-marfil/85">De martes a viernes al mediodía. Plato casero, rápido y bien servido.</p>
+    </div>
+    <div class="reveal rounded-3xl bg-brasa text-carbon p-8 md:p-10">
+      <p class="text-malbec text-xs font-bold tracking-[.2em]">TRADICIÓN</p>
+      <h3 class="font-serif font-bold text-3xl mt-3">2x1 en Ñoquis todos los 29</h3>
+      <p class="mt-3 text-carbon/80">Como manda la costumbre: el 29, ñoquis para compartir.</p>
+    </div>
+  </div>
+</section>
+
+<!-- CLUB -->
+<section id="club" class="pb-20 md:pb-28">
+  <div class="max-w-6xl mx-auto px-5 grid md:grid-cols-2 gap-10 items-center">
+    <div class="reveal photo rounded-3xl h-80 md:h-[26rem]"><img loading="lazy" src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=1100&q=75" alt="Salón del bodegón" onerror="this.remove()"></div>
+    <div class="reveal">
+      <p class="text-malbec font-bold tracking-[.2em] text-xs mb-3">LA EXPERIENCIA DEL CLUB OESTE</p>
+      <h2 class="font-serif font-bold text-3xl md:text-4xl">Entrás al club, caminás hasta el fondo…</h2>
+      <p class="mt-5 text-tinta/75 leading-relaxed">Cruzás el histórico Club Oeste, seguís hasta el fondo y aparece un salón cálido y familiar. Atención cercana, mesas para compartir y comida casera hecha en el momento. Así se vive La Morocha.</p>
+      <div class="mt-6 flex items-center gap-4 flex-wrap">
+        <div class="flex items-center gap-2 font-bold"><svg width="20" height="20" viewBox="0 0 24 24" fill="#D4882A"><path d="m12 2 3 6.500 7 .8-5.200 4.800 1.400 7L12 17.500 5.800 21l1.400-7L2 9.300l7-.8z"/></svg>4.7 en Google · +2.400 reseñas</div>
+        <a href="https://instagram.com/bodegon_la_morocha" target="_blank" rel="noopener" class="btn inline-flex items-center gap-2 border border-tinta/30 rounded-full px-5 py-2.5 text-sm font-semibold hover:bg-tinta hover:text-marfil">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.500" cy="6.500" r="1" fill="currentColor"/></svg>@bodegon_la_morocha</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- UBICACION -->
+<section id="ubicacion" class="bg-carbon text-marfil py-20 md:py-28">
+  <div class="max-w-6xl mx-auto px-5">
+    <div class="reveal"><p class="text-brasa font-bold tracking-[.2em] text-xs mb-3">UBICACIÓN Y HORARIOS</p>
+    <h2 class="font-serif font-bold text-3xl md:text-5xl">Te esperamos en Caballito</h2></div>
+    <div class="mt-10 grid md:grid-cols-3 gap-6">
+      <div class="reveal rounded-3xl border border-white/10 p-7">
+        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#D4882A" stroke-width="2"><path d="M12 22s7-6.200 7-12a7 7 0 0 0-14 0c0 5.800 7 12 7 12z"/><circle cx="12" cy="10" r="2.500"/></svg>
+        <h3 class="font-serif font-bold text-xl mt-4">Dirección</h3>
+        <p class="mt-2 text-marfil/80">Av. José María Moreno 446 (al fondo, dentro del Club Oeste), Caballito, CABA.</p>
+        <a class="inline-block mt-4 text-brasa font-semibold text-sm hover:underline" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Av.+Jos%C3%A9+Mar%C3%ADa+Moreno+446+Caballito">Ver en Google Maps →</a>
+      </div>
+      <div class="reveal rounded-3xl border border-white/10 p-7">
+        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#D4882A" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+        <h3 class="font-serif font-bold text-xl mt-4">Horarios</h3>
+        <ul class="mt-2 text-marfil/80 space-y-1 text-sm">
+          <li><b class="text-marfil">Mar a Vie:</b> 16:00 a 00:00 hs</li>
+          <li><b class="text-marfil">Sábados:</b> 12:00 a 16:00 y 20:00 a 00:00 hs</li>
+          <li><b class="text-marfil">Domingos:</b> 12:00 a 16:00 hs</li>
+        </ul>
+      </div>
+      <div class="reveal rounded-3xl border border-white/10 p-7">
+        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#D4882A" stroke-width="2"><path d="M3 11l9-8 9 8v10H3z"/><path d="M9 21v-6h6v6"/></svg>
+        <h3 class="font-serif font-bold text-xl mt-4">Modalidades</h3>
+        <p class="mt-2 text-marfil/80 text-sm">Salón (reserva recomendada), Take Away y Delivery.</p>
+        <a class="inline-block mt-4 text-brasa font-semibold text-sm hover:underline" href="https://wa.me/5491170765666?text=Hola%20La%20Morocha,%20quiero%20hacer%20una%20reserva">+54 9 11 7076-5666</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="bg-carbon text-marfil/50 text-center text-xs py-8 border-t border-white/10">© Bodegón La Morocha · Club Oeste, Caballito, Buenos Aires</footer>
+
+<!-- WHATSAPP FLOTANTE -->
+<a href="https://wa.me/5491170765666?text=Hola%20La%20Morocha,%20quiero%20hacer%20una%20reserva" aria-label="WhatsApp" class="wa-float fixed bottom-5 right-5 z-50 w-14 h-14 rounded-full bg-[#25D366] text-white grid place-items-center shadow-xl hover:scale-110 transition">
+  <svg width="30" height="30" viewBox="0 0 24 24" fill="currentColor"><path d="M20.500 3.500A11.800 11.800 0 0 0 12 0C5.400 0 .1 5.300.1 11.900c0 2.100.6 4.100 1.600 5.900L0 24l6.400-1.700a11.900 11.900 0 0 0 5.600 1.400c6.600 0 11.900-5.300 11.900-11.900 0-3.200-1.200-6.200-3.400-8.300zM12 21.700a9.800 9.800 0 0 1-5-1.400l-.4-.2-3.800 1 1-3.700-.2-.4A9.800 9.800 0 1 1 12 21.700z"/></svg>
+</a>
+
+<script>
+const MENU = {
+  entradas:[
+    ['Provoleta La Morocha','Morrón asado, tomate, cantimpalo, champignones y huevo frito. Pican 2.','$15.000'],
+    ['Empanadas Fritas La Morocha','Queso azul, chorizo colorado, panceta, ciruela y mozzarella.','$3.000'],
+    ['Milanesa de Carré de Cerdo a la Fugazzeta','Con puré de batata y huevos fritos. Comen 2/3.','$34.000'],
+    ['Gran Mila Napolitana / Gramajo','Porciones gigantes, ideales para compartir.','Consultar']],
+  parrilla:[
+    ['Parrillada Clásica para 2','Chorizo, morcilla, chinchulines, riñón, asado, vacío, bondiola y pollo con papas fritas.','$49.000'],
+    ['Parrillada Clásica para 4','La misma parrillada, para la mesa grande.','$78.000'],
+    ['Bife de Chorizo 500 g','Cortado grueso, a las brasas.','$28.000']],
+  pastas:[
+    ['Sorrentinos de Calabaza y Gruyere','Pasta casera con salsa a elección.','Consultar'],
+    ['Ñoquis caseros','2x1 todos los 29.','Consultar']],
+  postres:[
+    ['Postre La Morocha','Dulce de cayote casero, roquefort y nueces. Para compartir.','$12.000'],
+    ['Flan Casero Mixto','Con dulce de leche y crema.','Consultar']]
+};
+const menuEl=document.getElementById('menu');
+function render(k){
+  menuEl.innerHTML=MENU[k].map(([n,d,p])=>`<div class="py-5 flex justify-between gap-6 items-start group"><div><h4 class="font-serif font-bold text-lg group-hover:text-brasa transition">${n}</h4><p class="text-sm text-marfil/65 mt-1">${d}</p></div><span class="font-bold text-brasa whitespace-nowrap">${p}</span></div>`).join('');
+}
+render('entradas');
+document.querySelectorAll('.tab').forEach(b=>b.addEventListener('click',()=>{
+  document.querySelectorAll('.tab').forEach(x=>x.classList.remove('active'));
+  b.classList.add('active');render(b.dataset.t);
+}));
+// navbar
+const nav=document.getElementById('nav');
+const onScroll=()=>nav.classList.toggle('bg-carbon/95',scrollY>40);
+addEventListener('scroll',onScroll);onScroll();
+const mm=document.getElementById('mobmenu');
+document.getElementById('burger').onclick=()=>mm.classList.toggle('hidden');
+mm.querySelectorAll('a').forEach(a=>a.onclick=()=>mm.classList.add('hidden'));
+// reveal
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+</script>
+</body>
+</html>
